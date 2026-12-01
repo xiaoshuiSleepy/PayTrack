@@ -11,7 +11,15 @@ Kitty记账是一款**原生 Android 记账 App**（Kotlin 开发），核心亮
 
 整体界面为 Hello Kitty 卡通甜品主题（奶粉 × 玫瑰 × 奶油配色），兼具实用性与趣味性。
 
-![首页预览](docs/screenshot-home.png)
+## 界面预览
+
+| 首页：预算 + 自动捕获 | 统计：净值柱状图 | 手动记账 |
+| --- | --- | --- |
+| ![首页](docs/screenshot-home.png) | ![统计](docs/shot-stats.jpg) | ![记一笔](docs/shot-add.jpg) |
+
+| 记账可选日期 | 分类选择 | |
+| --- | --- | --- |
+| ![日期选择](docs/shot-date.jpg) | ![分类选择](docs/shot-category.jpg) | |
 
 ## 二、功能说明
 

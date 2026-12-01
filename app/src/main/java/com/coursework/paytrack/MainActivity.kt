@@ -98,7 +98,9 @@ class MainActivity : AppCompatActivity() {
         billsYear = shownYear
         billsMonth = shownMonth
 
-        showPage(0)
+        // 调试入口：adb 可用 --ei page N 直接打开指定页（截图用）
+        val startPage = intent?.getIntExtra("page", -1) ?: -1
+        showPage(if (startPage in 0..2) startPage else 0)
         refresh()
     }
 
