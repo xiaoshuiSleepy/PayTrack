@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Kitty 卡通主题：奶粉 × 玫瑰 × 奶油 -->
+    <color name="primary">#D16B8C</color>
+    <color name="primary_dark">#B55578</color>
+    <color name="primary_light">#F6A8C4</color>
+    <color name="bg">#FFF5F7</color>
+    <color name="card">#FFFFFF</color>
+    <color name="divider">#F3D9E1</color>
+    <color name="text_primary">#4A3B42</color>
+    <color name="text_secondary">#A08A93</color>
+    <color name="danger">#E35D7C</color>
+    <color name="income_green">#57B981</color>
+    <color name="lavender">#9B7ED9</color>
+</resources>

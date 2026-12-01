@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kitty记账</string>
+    <string name="service_label">Kitty记账支付监听</string>
+    <string name="nav_bills">账单</string>
+    <string name="nav_stats">统计</string>
+    <string name="nav_settings">设置</string>
+    <string name="budget_remaining">本月剩余预算</string>
+    <string name="budget_set_hint">点击卡片设置预算</string>
+    <string name="add_bill">＋ 记一笔</string>
+    <string name="pending_title">待确认（自动捕获）</string>
+    <string name="records_title">全部记录</string>
+    <string name="empty_hint">还没有账单\n开启通知监听后，微信 / 支付宝付款会自动出现在这里\n也可以点上方「记一笔」手动记录</string>
+    <string name="expense">支出</string>
+    <string name="income">收入</string>
+    <string name="daily_chart">每日收支</string>
+    <string name="day_detail_hint">点击上方柱子查看每日收支</string>
+    <string name="category_rank">分类排行</string>
+    <string name="notification_listen">支付通知监听</string>
+    <string name="open_notification_access">去开启「通知使用权」</string>
+    <string name="listen_wechat">监听微信支付</string>
+    <string name="listen_alipay">监听支付宝</string>
+    <string name="export_csv">导出账单 CSV</string>
+    <string name="clear_data">清空全部数据</string>
+    <string name="about">智记账 PayTrack · 数据仅保存在本机，不上传任何服务器</string>
+    <string name="debug_title">调试信息（最近捕获的通知）</string>
+    <string name="debug_empty">暂无捕获记录</string>
+    <string name="fix_listener">收不到通知？点我修复</string>
+    <string name="battery_settings">防杀设置（自启动 / 省电无限制）</string>
+    <string name="confirm">确认</string>
+    <string name="discard">忽略</string>
+    <string name="hint_amount">金额（元）</string>
+    <string name="hint_merchant">商户 / 备注</string>
+</resources>
