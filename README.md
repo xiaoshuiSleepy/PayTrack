@@ -77,7 +77,11 @@ app/src/main/java/com/coursework/paytrack/
 ## 五、运行方法
 
 ### 方式一：直接安装 APK
-使用release产物或自行构建的 `app-debug.apk`，安装到 Android 手机（Android 8.0+）后：
+
+下载地址（仓库内直接下载）：
+[Kitty记账-v2.1.apk](https://github.com/xiaoshuiSleepy/PayTrack/raw/main/release/Kitty记账-v2.1.apk)
+
+也可在仓库 `release/` 目录中点击文件后下载。安装到 Android 手机（Android 8.0+）后：
 1. 打开 App → 设置页 → 开启「通知使用权」
 2. 用微信 / 支付宝任意付一笔（如给朋友转 0.01 元）
 3. 回到 App，「待确认」中出现该账单，点击「确认」入账
